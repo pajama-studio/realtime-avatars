@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-26T19:28:42.453Z",
+  "updatedAt": "2026-11-30T23:14:46.157Z",
   "source": "arXiv",
   "methods": {
     "metahuman": {
@@ -86,14 +86,6 @@
           "tags": [
             "gaussian"
           ]
-        },
-        {
-          "title": "Ex-Omni: Enabling 3D Facial Animation Generation for Omni-modal Large Language Models",
-          "link": "https://arxiv.org/abs/2602.07106v3",
-          "published": "2026-02-06T18:03:30.000Z",
-          "authors": "Haoyu Zhang",
-          "summary": "Omni-modal large language models (OLLMs) aim to unify multimodal understanding and generation, yet extending them to jointly produce speech and 3D facial animation remains largely underexplored. A key challenge is the mismatch between the discrete semantic reasoning of LLMs an...",
-          "tags": []
         }
       ]
     },
@@ -235,6 +227,17 @@
       "query": "cat:cs.CV AND (all:gaussian AND (all:splatting OR all:\"gaussian splatting\" OR all:3dgs) AND (all:avatar OR all:human OR all:head OR all:talking OR all:conversation OR all:\"large avatar\"))",
       "items": [
         {
+          "title": "UniFoS: Unifying 3D Foundation Priors with Stereo Geometry for Real-Time Human Gaussian Splatting",
+          "link": "https://arxiv.org/abs/2611.37087v1",
+          "published": "2026-11-27T08:45:51.000Z",
+          "authors": "Shunyuan Zheng",
+          "summary": "Human novel view synthesis places coupled demands on geometric fidelity, cross-view consistency, and rendering efficiency. Feed-forward Gaussian Splatting has shown strong potential for this task by avoiding per-scene optimization, yet existing stereo-based methods rely heavil...",
+          "tags": [
+            "gaussian",
+            "real-time"
+          ]
+        },
+        {
           "title": "Feed-Forward Adaptive Gaussian Splatting for Interactive Medical Volume Rendering",
           "link": "https://arxiv.org/abs/2611.34478v1",
           "published": "2026-11-25T14:43:03.000Z",
@@ -353,16 +356,6 @@
           "tags": [
             "gaussian",
             "multi-view"
-          ]
-        },
-        {
-          "title": "AOV-GS: Active Open-Vocabulary Semantic Mapping with 3D Gaussian Splatting",
-          "link": "https://arxiv.org/abs/2610.29374v1",
-          "published": "2026-10-21T08:02:14.000Z",
-          "authors": "Rodion Shkokov",
-          "summary": "Robots deployed in human-centered environments need maps that support both geometric navigation and open-vocabulary semantic queries beyond a fixed label set. A key challenge is enriching such maps with semantic information without relying on manually annotated segmentation ma...",
-          "tags": [
-            "gaussian"
           ]
         }
       ]
