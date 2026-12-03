@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:14:46.157Z",
+  "updatedAt": "2026-12-03T12:24:57.768Z",
   "source": "arXiv",
   "methods": {
     "metahuman": {
@@ -93,6 +93,19 @@
       "label": "Generative Video Models",
       "query": "cat:cs.CV AND ((all:\"talking head\" OR all:\"portrait animation\" OR all:\"head avatar\" OR all:reenactment) AND (all:audio OR all:speech OR all:lip OR all:avatar))",
       "items": [
+        {
+          "title": "GauBlend: Dynamic Gaussian Blending Bases via One-Step Diffusion for One-Shot Animatable Head Avatars",
+          "link": "https://arxiv.org/abs/2611.38753v1",
+          "published": "2026-11-28T11:34:02.000Z",
+          "authors": "Shuling Zhao",
+          "summary": "One-shot animatable head avatar reconstruction aims to reconstruct a 3D head from a single image and animate it under novel motions. Although recent feed-forward methods have advanced the field with large regression-based transformers, it remains challenging to efficiently mod...",
+          "tags": [
+            "diffusion",
+            "gaussian",
+            "monocular",
+            "transformer"
+          ]
+        },
         {
           "title": "LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies",
           "link": "https://arxiv.org/abs/2611.34940v1",
@@ -208,17 +221,6 @@
             "lip-sync",
             "real-time"
           ]
-        },
-        {
-          "title": "PixReenact: Pixel-Conditioned Causal Video Diffusion for Streaming Head-Avatar Reenactment",
-          "link": "https://arxiv.org/abs/2610.05233v1",
-          "published": "2026-10-04T13:57:42.000Z",
-          "authors": "Gavriel Habib",
-          "summary": "Streaming head-avatar reenactment aims to animate a reference image according to a live driving video, requiring robust motion transfer, long-term identity stability, and low latency. Existing methods often rely on specialized identity or motion representations, which can disc...",
-          "tags": [
-            "diffusion",
-            "real-time"
-          ]
         }
       ]
     },
@@ -226,6 +228,27 @@
       "label": "Gaussian Splatting (3DGS)",
       "query": "cat:cs.CV AND (all:gaussian AND (all:splatting OR all:\"gaussian splatting\" OR all:3dgs) AND (all:avatar OR all:human OR all:head OR all:talking OR all:conversation OR all:\"large avatar\"))",
       "items": [
+        {
+          "title": "TweenGS: Supervising 4D Gaussians Between Captured Frames",
+          "link": "https://arxiv.org/abs/2612.00762v1",
+          "published": "2026-12-01T02:30:27.000Z",
+          "authors": "Jingong Chen",
+          "summary": "4D Gaussian Splatting enables free-viewpoint, continuous-time reconstruction from multi-view video. However, its accuracy at unobserved timestamps remains below per-camera video frame interpolation for human performance. Yet, video frame interpolation cannot synthesize novel v...",
+          "tags": [
+            "gaussian",
+            "multi-view"
+          ]
+        },
+        {
+          "title": "DriveWild3R: Feedforward Transient Removal and Compact Reconstruction of Multi-Traversal Driving Data",
+          "link": "https://arxiv.org/abs/2611.39071v1",
+          "published": "2026-11-28T19:52:11.000Z",
+          "authors": "Finn Köhler",
+          "summary": "Multi-traversal drives observe the same road block under changing traffic and lighting, offering more observations from various viewpoints compared to single-traversal data. Existing feedforward 3D Gaussian Splatting approaches reconstruct a scene within seconds, yet on such d...",
+          "tags": [
+            "gaussian"
+          ]
+        },
         {
           "title": "UniFoS: Unifying 3D Foundation Priors with Stereo Geometry for Real-Time Human Gaussian Splatting",
           "link": "https://arxiv.org/abs/2611.37087v1",
@@ -249,7 +272,7 @@
         },
         {
           "title": "SplatWAM: Splatting World Action Models for Real-Time 3D Imagination",
-          "link": "https://arxiv.org/abs/2611.33467v1",
+          "link": "https://arxiv.org/abs/2611.33467v3",
           "published": "2026-11-24T21:43:32.000Z",
           "authors": "Frank Tsu-Fang Lu",
           "summary": "World models typically predict future observations in pixel or latent space, limiting their ability to directly represent true 3D scene evolution. We present SplatWAM (Splatting World Action Model), a generative world model that learns action-conditioned dynamics directly over...",
@@ -335,27 +358,6 @@
           "summary": "Photorealistic volume rendering of computed tomography (CT) may convey anatomy intuitively, but it needs the CT data, dedicated software and a powerful graphics processor. Three-dimensional Gaussian splatting (3DGS) displays photorealistic scenes in real time on less powerful ...",
           "tags": [
             "gaussian"
-          ]
-        },
-        {
-          "title": "PrinGS: Privacy Preservation in Gaussian Splatting",
-          "link": "https://arxiv.org/abs/2610.36168v2",
-          "published": "2026-10-26T19:02:22.000Z",
-          "authors": "Gaurav Behera",
-          "summary": "3D Gaussian Splatting (3DGS) has rapidly become the preferred representation for high-fidelity novel view synthesis and 3D scene reconstruction. However, the learned representation encodes sensitive visual information including human faces, license plates, documents, and compu...",
-          "tags": [
-            "gaussian"
-          ]
-        },
-        {
-          "title": "Complexity-guided Regularization for Generalizable Human Gaussian Splatting",
-          "link": "https://arxiv.org/abs/2610.35152v1",
-          "published": "2026-10-26T10:18:03.000Z",
-          "authors": "Gun Ryu",
-          "summary": "Recent studies on generalizable human Gaussian splatting have achieved the notable progress in synthesizing novel views of unseen human subjects from multi-view images. Despite this progress, existing methods still struggle to represent fine-grained details of human subjects, ...",
-          "tags": [
-            "gaussian",
-            "multi-view"
           ]
         }
       ]
