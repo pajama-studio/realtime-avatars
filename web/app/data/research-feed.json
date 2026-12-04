@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T12:24:57.768Z",
+  "updatedAt": "2026-12-04T18:53:07.867Z",
   "source": "arXiv",
   "methods": {
     "metahuman": {
@@ -76,16 +76,6 @@
           "authors": "Zejian Kang",
           "summary": "Accurate facial estimation is crucial for realistic digital human animation, and ARKit blendshape coefficients offer an interpretable representation by mapping facial motions to semantic animation controls. However, learning high-quality ARKit coefficient prediction remains li...",
           "tags": []
-        },
-        {
-          "title": "Retrieval-Augmented Gaussian Avatars: Improving Expression Generalization",
-          "link": "https://arxiv.org/abs/2603.08645v1",
-          "published": "2026-03-09T17:24:11.000Z",
-          "authors": "Matan Levy",
-          "summary": "Template-free animatable head avatars can achieve high visual fidelity by learning expression-dependent facial deformation directly from a subject's capture, avoiding parametric face templates and hand-designed blendshape spaces. However, since learned deformation is supervise...",
-          "tags": [
-            "gaussian"
-          ]
         }
       ]
     },
@@ -229,6 +219,17 @@
       "query": "cat:cs.CV AND (all:gaussian AND (all:splatting OR all:\"gaussian splatting\" OR all:3dgs) AND (all:avatar OR all:human OR all:head OR all:talking OR all:conversation OR all:\"large avatar\"))",
       "items": [
         {
+          "title": "MDGS: Leveraging Temporal Consistency through Motion Dictionary Learning for Dynamic Gaussian Splatting",
+          "link": "https://arxiv.org/abs/2612.05465v1",
+          "published": "2026-12-03T10:54:16.000Z",
+          "authors": "The Hiep Nguyen",
+          "summary": "Dynamic Gaussian Splatting has recently emerged as a high-performance paradigm for the real-time reconstruction and rendering of non-rigid scenes. Despite its potential, existing methodologies for autonomous driving often necessitate costly manual 3D annotations, such as bound...",
+          "tags": [
+            "gaussian",
+            "real-time"
+          ]
+        },
+        {
           "title": "TweenGS: Supervising 4D Gaussians Between Captured Frames",
           "link": "https://arxiv.org/abs/2612.00762v1",
           "published": "2026-12-01T02:30:27.000Z",
@@ -348,16 +349,6 @@
           "tags": [
             "gaussian",
             "real-time"
-          ]
-        },
-        {
-          "title": "CTBakeGS: training-free baking of photorealistic CT volume renderings into 3D Gaussian splats",
-          "link": "https://arxiv.org/abs/2610.37406v1",
-          "published": "2026-10-27T15:21:01.000Z",
-          "authors": "Haruki Fukuda",
-          "summary": "Photorealistic volume rendering of computed tomography (CT) may convey anatomy intuitively, but it needs the CT data, dedicated software and a powerful graphics processor. Three-dimensional Gaussian splatting (3DGS) displays photorealistic scenes in real time on less powerful ...",
-          "tags": [
-            "gaussian"
           ]
         }
       ]
