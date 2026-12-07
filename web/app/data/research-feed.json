@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T18:53:07.867Z",
+  "updatedAt": "2026-12-07T23:42:49.546Z",
   "source": "arXiv",
   "methods": {
     "metahuman": {
@@ -83,6 +83,17 @@
       "label": "Generative Video Models",
       "query": "cat:cs.CV AND ((all:\"talking head\" OR all:\"portrait animation\" OR all:\"head avatar\" OR all:reenactment) AND (all:audio OR all:speech OR all:lip OR all:avatar))",
       "items": [
+        {
+          "title": "DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze",
+          "link": "https://arxiv.org/abs/2612.07516v1",
+          "published": "2026-12-04T14:02:45.000Z",
+          "authors": "Xiangwei Shi",
+          "summary": "Audio-driven talking head generation has achieved strong lip synchronization and visual fidelity, yet generated faces often lack the spontaneous head pose and gaze behavior observed in natural conversation. While recent studio datasets offer rich geometric supervision, they co...",
+          "tags": [
+            "audio-driven",
+            "lip-sync"
+          ]
+        },
         {
           "title": "GauBlend: Dynamic Gaussian Blending Bases via One-Step Diffusion for One-Shot Animatable Head Avatars",
           "link": "https://arxiv.org/abs/2611.38753v1",
@@ -200,17 +211,6 @@
           "tags": [
             "lip-sync"
           ]
-        },
-        {
-          "title": "Talk Like You: Imitating How You Speak in Real-Time Talking Head Generation",
-          "link": "https://arxiv.org/abs/2610.06658v1",
-          "published": "2026-10-05T16:35:12.000Z",
-          "authors": "Baiqin Wang",
-          "summary": "In daily life, each person exhibits unique speaking habits, leading to subtle yet consistent lip-shape variations even when pronouncing the same word. Although recent talking head generation methods have achieved impressive visual fidelity and lip synchronization, they largely...",
-          "tags": [
-            "lip-sync",
-            "real-time"
-          ]
         }
       ]
     },
@@ -218,6 +218,38 @@
       "label": "Gaussian Splatting (3DGS)",
       "query": "cat:cs.CV AND (all:gaussian AND (all:splatting OR all:\"gaussian splatting\" OR all:3dgs) AND (all:avatar OR all:human OR all:head OR all:talking OR all:conversation OR all:\"large avatar\"))",
       "items": [
+        {
+          "title": "DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze",
+          "link": "https://arxiv.org/abs/2612.07516v1",
+          "published": "2026-12-04T14:02:45.000Z",
+          "authors": "Xiangwei Shi",
+          "summary": "Audio-driven talking head generation has achieved strong lip synchronization and visual fidelity, yet generated faces often lack the spontaneous head pose and gaze behavior observed in natural conversation. While recent studio datasets offer rich geometric supervision, they co...",
+          "tags": [
+            "audio-driven",
+            "lip-sync"
+          ]
+        },
+        {
+          "title": "3D gaussian splatting in construction - fundamentals and applications",
+          "link": "https://arxiv.org/abs/2612.07166v1",
+          "published": "2026-12-04T09:45:23.000Z",
+          "authors": "Niels Bartels",
+          "summary": "3D Gaussian Splatting (3DGS) has rapidly emerged as a volumetric rendering technique that reconstructs photorealistic, real-time-navigable scenes from ordinary images or video, offering a low-cost and accessible alternative to established reality-capture methods such as terres...",
+          "tags": [
+            "gaussian",
+            "real-time"
+          ]
+        },
+        {
+          "title": "A natural language interface for urban 3DGS scene representations using large language models",
+          "link": "https://arxiv.org/abs/2612.07126v1",
+          "published": "2026-12-04T09:18:46.000Z",
+          "authors": "Benjamin Kahl",
+          "summary": "While 3D Gaussian Splatting (3DGS) has significantly advanced 3D urban reconstruction, raw splat representations lack object-level semantic awareness. This paper presents a model-agnostic natural language interface that enables intuitive, conversational interaction with urban ...",
+          "tags": [
+            "gaussian"
+          ]
+        },
         {
           "title": "MDGS: Leveraging Temporal Consistency through Motion Dictionary Learning for Dynamic Gaussian Splatting",
           "link": "https://arxiv.org/abs/2612.05465v1",
@@ -314,41 +346,6 @@
             "gaussian",
             "monocular",
             "multi-view"
-          ]
-        },
-        {
-          "title": "EDGAR: Efficient Diffusion-Driven Gaussian Avatar Refinement via Synthetic Failure",
-          "link": "https://arxiv.org/abs/2611.07909v1",
-          "published": "2026-11-05T12:25:51.000Z",
-          "authors": "Kwan Yun",
-          "summary": "Recent advances in Gaussian splatting have enabled efficient and photorealistic head avatar reconstruction, yet monocular video-based or image-based methods still suffer from under-constrained geometry and texture, leading to artifacts such as blurring, stretching, and tempora...",
-          "tags": [
-            "diffusion",
-            "gaussian",
-            "monocular"
-          ]
-        },
-        {
-          "title": "3DGS-VBench+ and 3DGSV-Assessor: A Multi-Dimensional Subjective Benchmark and a Reference-Flexible Objective Model for 3D Gaussian Splatting Video Quality Assessment",
-          "link": "https://arxiv.org/abs/2611.04498v1",
-          "published": "2026-11-03T08:26:13.000Z",
-          "authors": "Yuke Xing",
-          "summary": "3D Gaussian Splatting (3DGS) enables real-time novel view synthesis (NVS), but its heavy storage makes compression essential, and both training and compression introduce representation-specific distortions. Since generative compression in many methods treats geometric and colo...",
-          "tags": [
-            "compression",
-            "gaussian",
-            "real-time"
-          ]
-        },
-        {
-          "title": "GaussFlaw: Fine-Grained Perceptual Diagnosis for 3D Gaussian Splatting",
-          "link": "https://arxiv.org/abs/2611.02767v1",
-          "published": "2026-11-02T08:46:50.000Z",
-          "authors": "Shaocheng Shen",
-          "summary": "3D Gaussian Splatting (3DGS) enables photorealistic novel- view synthesis with real-time rendering, yet fine-grained di- agnosis of its rendering artifacts remains challenging. These artifacts are typically spatially localized and exhibit diverse degradation patterns, making t...",
-          "tags": [
-            "gaussian",
-            "real-time"
           ]
         }
       ]
