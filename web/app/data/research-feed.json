@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T23:42:49.546Z",
+  "updatedAt": "2026-12-08T21:51:10.186Z",
   "source": "arXiv",
   "methods": {
     "metahuman": {
@@ -83,6 +83,17 @@
       "label": "Generative Video Models",
       "query": "cat:cs.CV AND ((all:\"talking head\" OR all:\"portrait animation\" OR all:\"head avatar\" OR all:reenactment) AND (all:audio OR all:speech OR all:lip OR all:avatar))",
       "items": [
+        {
+          "title": "D-CMEG: Learning Deformable Cross-Modal Emotion Graphs for Talking Head Emotion Editing",
+          "link": "https://arxiv.org/abs/2612.08696v1",
+          "published": "2026-12-05T08:44:53.000Z",
+          "authors": "Haijie Yang",
+          "summary": "Talking head emotion editing aims to modify facial expressions toward a desired emotion while preserving the speaker's identity and speech-driven articulation. Existing cross-modal approaches lack explicit geometric organization of emotion categories and intensity levels, limi...",
+          "tags": [
+            "audio-driven",
+            "diffusion"
+          ]
+        },
         {
           "title": "DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze",
           "link": "https://arxiv.org/abs/2612.07516v1",
@@ -200,16 +211,6 @@
             "diffusion",
             "real-time",
             "telepresence"
-          ]
-        },
-        {
-          "title": "PVSync: A Unified Lip-Sync Expert for Timing and Articulation",
-          "link": "https://arxiv.org/abs/2610.09223v1",
-          "published": "2026-10-06T23:36:54.000Z",
-          "authors": "Kevin Stephen",
-          "summary": "Lip movements can match the timing of speech without matching the spoken sounds. We introduce PVSync, a unified model for audio-visual offset estimation and phoneme-level articulation scoring. PVSync combines window-level contrastive learning for synchronisation with a phoneme...",
-          "tags": [
-            "lip-sync"
           ]
         }
       ]
