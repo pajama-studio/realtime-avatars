@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:51:10.186Z",
+  "updatedAt": "2026-12-11T03:11:36.744Z",
   "source": "arXiv",
   "methods": {
     "metahuman": {
@@ -83,6 +83,17 @@
       "label": "Generative Video Models",
       "query": "cat:cs.CV AND ((all:\"talking head\" OR all:\"portrait animation\" OR all:\"head avatar\" OR all:reenactment) AND (all:audio OR all:speech OR all:lip OR all:avatar))",
       "items": [
+        {
+          "title": "Editability Map-Guided Morphing for 4D Gaussian Head Avatar Stylization",
+          "link": "https://arxiv.org/abs/2612.14733v1",
+          "published": "2026-12-09T10:24:26.000Z",
+          "authors": "Changmin Lee",
+          "summary": "Transforming animatable 4D Gaussian head avatars into target styles requires modifying appearance and geometry while preserving the source identity and facial motion. Existing methods using diffusion-edited renderings as supervision struggle when stylization requires coordinat...",
+          "tags": [
+            "diffusion",
+            "gaussian"
+          ]
+        },
         {
           "title": "D-CMEG: Learning Deformable Cross-Modal Emotion Graphs for Talking Head Emotion Editing",
           "link": "https://arxiv.org/abs/2612.08696v1",
@@ -199,19 +210,6 @@
           "authors": "Kyeongrae Kim",
           "summary": "Recent progress in generative models has made talking-head deepfakes highly realistic and easy to create, jeopardizing public trust. However, most audio-visual deepfake detectors rely on lip-speech synchronization and are designed for static, frontal videos, limiting their rel...",
           "tags": []
-        },
-        {
-          "title": "No Distillation Needed: Single-Pass Real-Time Talking Heads via Acausal Noise Shaping",
-          "link": "https://arxiv.org/abs/2610.11070v1",
-          "published": "2026-10-08T01:30:35.000Z",
-          "authors": "Yu Han",
-          "summary": "Audio-driven facial animation underpins real-time avatars, telepresence, and embodied virtual agents. And it must run online: each frame emitted from audio observed up to the current time, at interactive rates. Recent progress is dominated by diffusion models, which need many ...",
-          "tags": [
-            "audio-driven",
-            "diffusion",
-            "real-time",
-            "telepresence"
-          ]
         }
       ]
     },
@@ -219,6 +217,26 @@
       "label": "Gaussian Splatting (3DGS)",
       "query": "cat:cs.CV AND (all:gaussian AND (all:splatting OR all:\"gaussian splatting\" OR all:3dgs) AND (all:avatar OR all:human OR all:head OR all:talking OR all:conversation OR all:\"large avatar\"))",
       "items": [
+        {
+          "title": "Splat2View: Learning Viewpoint Utility Fields for 3D Gaussian Splatting",
+          "link": "https://arxiv.org/abs/2612.16209v1",
+          "published": "2026-12-10T06:28:05.000Z",
+          "authors": "Kyumin Kim",
+          "summary": "We propose Splat2View, which models viewpoint utility in a reconstructed 3D Gaussian Splatting (3DGS) scene as a continuous Viewpoint Utility Field (VUF). VUF combines view-dependent rendering reliability and object representativeness, extending 3DGS into a viewability-aware r...",
+          "tags": [
+            "gaussian"
+          ]
+        },
+        {
+          "title": "PUG: Prior-Guided Anisotropy for Expressive 3D Gaussian Human Avatars",
+          "link": "https://arxiv.org/abs/2612.14184v1",
+          "published": "2026-12-09T02:12:26.000Z",
+          "authors": "Zhaoxin Shi",
+          "summary": "Creating photorealistic and animatable human avatars with 3D Gaussian Splatting remains challenging under large articulated motion, where photometric optimization can trade off Gaussian center offsets against anisotropic rendered footprints and produce pose-specific geometry. ...",
+          "tags": [
+            "gaussian"
+          ]
+        },
         {
           "title": "DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze",
           "link": "https://arxiv.org/abs/2612.07516v1",
@@ -324,28 +342,6 @@
           "summary": "We present WildAnySplat, a feed-forward 3D Gaussian Splatting framework that enables robust novel-view synthesis from in-the-wild multi-view images. Unlike controlled captures, real-world images often contain multi-view inconsistencies caused by transient occluders, illuminati...",
           "tags": [
             "gaussian",
-            "multi-view"
-          ]
-        },
-        {
-          "title": "CoSphere-SLAM: Multi-Agent Panoramic Gaussian Splatting SLAM with Spherical Loop Closure",
-          "link": "https://arxiv.org/abs/2611.22235v2",
-          "published": "2026-11-17T05:37:15.000Z",
-          "authors": "Qi Shao",
-          "summary": "Dense collaborative mapping is essential for search and rescue, building inspection, and warehouse automation, where panoramic cameras capture the entire surroundings in a single frame. Unlike pinhole agents that share views only at similar headings, panoramic agents observe o...",
-          "tags": [
-            "gaussian"
-          ]
-        },
-        {
-          "title": "InstantHand: Feed-Forward 3D Gaussian Splatting for Animatable Hand Avatar Reconstruction from a Single Image",
-          "link": "https://arxiv.org/abs/2611.08330v1",
-          "published": "2026-11-05T17:21:08.000Z",
-          "authors": "Chanho Kim",
-          "summary": "Hand avatar reconstruction typically relies on multi-view capture or per-subject optimization, limiting its scalability. We introduce InstantHand, a feed-forward framework that constructs an animatable 3D Gaussian hand avatar from a single image using off-the-shelf MANO, camer...",
-          "tags": [
-            "gaussian",
-            "monocular",
             "multi-view"
           ]
         }
