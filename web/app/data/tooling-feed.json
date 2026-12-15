@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T01:41:19.768Z",
+  "updatedAt": "2026-12-15T07:28:55.888Z",
   "source": "GitHub Search",
   "queries": {
     "metahuman": {
@@ -10,7 +10,7 @@
           "name": "YUANZHUO-BNU/metahuman_overview",
           "link": "https://github.com/YUANZHUO-BNU/metahuman_overview",
           "description": "",
-          "stars": 1225,
+          "stars": 1224,
           "pushedAt": "2025-01-08T10:04:36.000Z",
           "language": ""
         },
@@ -34,7 +34,7 @@
           "name": "poly-hammer/character-dna-addon",
           "link": "https://github.com/poly-hammer/character-dna-addon",
           "description": "Imports MetaHuman head and body components into Blender from a their DNA files, lets you customize them, then send them back to MetaHuman Creator.",
-          "stars": 341,
+          "stars": 342,
           "pushedAt": "2026-12-12T14:03:24.000Z",
           "language": "Python"
         },
@@ -120,7 +120,7 @@
           "name": "yuyuyzl/EasyVtuber",
           "link": "https://github.com/yuyuyzl/EasyVtuber",
           "description": "Based on Talking-head-anime 3, works like Vtube Studio.",
-          "stars": 3091,
+          "stars": 3092,
           "pushedAt": "2026-02-12T07:11:57.000Z",
           "language": "Python"
         },
@@ -136,7 +136,7 @@
           "name": "andyhuo520/digital-human-koubo",
           "link": "https://github.com/andyhuo520/digital-human-koubo",
           "description": "AI digital-human talking-head videos from one photo: Renoise MCP generation + 5 editing styles + 48 creator-grade packaging components. Agent skill for Claude Code / Codex / OpenClaw / WorkBuddy ...",
-          "stars": 2346,
+          "stars": 2355,
           "pushedAt": "2026-10-31T12:05:46.000Z",
           "language": "TypeScript"
         },
@@ -152,7 +152,7 @@
           "name": "harlanhong/awesome-talking-head-generation",
           "link": "https://github.com/harlanhong/awesome-talking-head-generation",
           "description": "",
-          "stars": 1950,
+          "stars": 1951,
           "pushedAt": "2026-11-08T07:37:13.000Z",
           "language": ""
         },
@@ -160,7 +160,7 @@
           "name": "ali-vilab/dreamtalk",
           "link": "https://github.com/ali-vilab/dreamtalk",
           "description": "Official implementations for paper: DreamTalk: When Expressive Talking Head Generation Meets Diffusion Probabilistic Models",
-          "stars": 1788,
+          "stars": 1789,
           "pushedAt": "2024-01-15T19:11:17.000Z",
           "language": "Python"
         },
@@ -168,7 +168,7 @@
           "name": "met4citizen/TalkingHead",
           "link": "https://github.com/met4citizen/TalkingHead",
           "description": "Talking Head (3D): A JavaScript class for real-time lip-sync using full-body 3D avatars.",
-          "stars": 1746,
+          "stars": 1749,
           "pushedAt": "2026-11-04T09:50:28.000Z",
           "language": "JavaScript"
         }
@@ -182,7 +182,7 @@
           "name": "graphdeco-inria/gaussian-splatting",
           "link": "https://github.com/graphdeco-inria/gaussian-splatting",
           "description": "Original reference implementation of \"3D Gaussian Splatting for Real-Time Radiance Field Rendering\"",
-          "stars": 24716,
+          "stars": 24721,
           "pushedAt": "2025-10-17T14:28:15.000Z",
           "language": "Python"
         },
@@ -190,7 +190,7 @@
           "name": "playcanvas/supersplat",
           "link": "https://github.com/playcanvas/supersplat",
           "description": "3D Gaussian Splat Editor",
-          "stars": 10807,
+          "stars": 10811,
           "pushedAt": "2026-12-07T18:02:21.000Z",
           "language": "TypeScript"
         },
@@ -198,7 +198,7 @@
           "name": "MrNeRF/awesome-3D-gaussian-splatting",
           "link": "https://github.com/MrNeRF/awesome-3D-gaussian-splatting",
           "description": "Curated list of papers and resources focused on 3D Gaussian Splatting, intended to keep pace with the anticipated surge of research in the coming months.",
-          "stars": 9044,
+          "stars": 9046,
           "pushedAt": "2026-11-30T15:47:55.000Z",
           "language": "Python"
         },
@@ -206,7 +206,7 @@
           "name": "nerfstudio-project/gsplat",
           "link": "https://github.com/nerfstudio-project/gsplat",
           "description": "CUDA accelerated rasterization of gaussian splatting",
-          "stars": 6052,
+          "stars": 6057,
           "pushedAt": "2026-12-03T20:49:03.000Z",
           "language": "Python"
         },
@@ -222,9 +222,17 @@
           "name": "MrNeRF/LichtFeld-Studio",
           "link": "https://github.com/MrNeRF/LichtFeld-Studio",
           "description": "Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.",
-          "stars": 4126,
-          "pushedAt": "2026-12-13T23:00:46.000Z",
+          "stars": 4132,
+          "pushedAt": "2026-12-15T07:01:17.000Z",
           "language": "C++"
+        },
+        {
+          "name": "sparkjsdev/spark",
+          "link": "https://github.com/sparkjsdev/spark",
+          "description": ":sparkles: An advanced 3D Gaussian Splatting renderer for THREE.js",
+          "stars": 4073,
+          "pushedAt": "2026-12-08T19:14:25.000Z",
+          "language": "TypeScript"
         },
         {
           "name": "hustvl/4DGaussians",
@@ -235,18 +243,10 @@
           "language": "Jupyter Notebook"
         },
         {
-          "name": "sparkjsdev/spark",
-          "link": "https://github.com/sparkjsdev/spark",
-          "description": ":sparkles: An advanced 3D Gaussian Splatting renderer for THREE.js",
-          "stars": 4067,
-          "pushedAt": "2026-12-08T19:14:25.000Z",
-          "language": "TypeScript"
-        },
-        {
           "name": "Anttwo/SuGaR",
           "link": "https://github.com/Anttwo/SuGaR",
           "description": "[CVPR 2024] Official PyTorch implementation of SuGaR: Surface-Aligned Gaussian Splatting for Efficient 3D Mesh Reconstruction and High-Quality Mesh Rendering",
-          "stars": 3589,
+          "stars": 3588,
           "pushedAt": "2024-09-24T15:13:31.000Z",
           "language": "C++"
         },

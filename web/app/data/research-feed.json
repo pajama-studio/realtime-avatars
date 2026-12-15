@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T03:11:36.744Z",
+  "updatedAt": "2026-12-15T07:28:52.949Z",
   "source": "arXiv",
   "methods": {
     "metahuman": {
@@ -84,6 +84,17 @@
       "query": "cat:cs.CV AND ((all:\"talking head\" OR all:\"portrait animation\" OR all:\"head avatar\" OR all:reenactment) AND (all:audio OR all:speech OR all:lip OR all:avatar))",
       "items": [
         {
+          "title": "From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars",
+          "link": "https://arxiv.org/abs/2612.18661v1",
+          "published": "2026-12-11T15:12:56.000Z",
+          "authors": "Andrija Petrović",
+          "summary": "Audio-driven video diffusion models such as InfiniteTalk produce convincing talking-head video, but they need several GPU-seconds for every second of output and cannot drive an interactive avatar. We present a recipe that distils a few hours of a teacher's renders of one chara...",
+          "tags": [
+            "audio-driven",
+            "diffusion"
+          ]
+        },
+        {
           "title": "Editability Map-Guided Morphing for 4D Gaussian Head Avatar Stylization",
           "link": "https://arxiv.org/abs/2612.14733v1",
           "published": "2026-12-09T10:24:26.000Z",
@@ -92,6 +103,18 @@
           "tags": [
             "diffusion",
             "gaussian"
+          ]
+        },
+        {
+          "title": "LightningHead: Audio-Driven DiT with Motion-Appearance Warping for Real-Time One-Shot Portrait Animation",
+          "link": "https://arxiv.org/abs/2612.19132v1",
+          "published": "2026-12-06T10:07:08.000Z",
+          "authors": "Yudi Ruan",
+          "summary": "Diffusion-based models have demonstrated strong generative capacity for portrait animation, yet their substantial computational overhead hinders deployment in real-time, interactive avatar systems. We introduce LightningHead, a lightweight, audio-driven portrait animation fram...",
+          "tags": [
+            "audio-driven",
+            "diffusion",
+            "real-time"
           ]
         },
         {
@@ -191,24 +214,6 @@
           "published": "2026-10-24T03:01:21.000Z",
           "authors": "Yuesheng Huang",
           "summary": "Localized AI manipulations in long-form videos often affect brief events within otherwise authentic content, making video-level classification insufficient for forensic analysis. Existing audio-visual deepfake benchmarks largely focus on short talking-head clips, while long-fo...",
-          "tags": []
-        },
-        {
-          "title": "Video Diffusion Avatars: Taming Video Diffusion Models into Controllable 3D Avatars",
-          "link": "https://arxiv.org/abs/2610.23772v1",
-          "published": "2026-10-16T17:08:33.000Z",
-          "authors": "Simon Giebenhain",
-          "summary": "Video diffusion models (VDMs) trained on internet-scale data encode a rich prior on appearance, motion, and physics that is difficult to replicate with explicit 3D rendering and costly 3D data capture. We introduce Video Diffusion Avatars (VDAs), a method that creates photo-re...",
-          "tags": [
-            "diffusion"
-          ]
-        },
-        {
-          "title": "Physics-Aware Deepfake Detection via Distance-Speech Consistency",
-          "link": "https://arxiv.org/abs/2610.18485v1",
-          "published": "2026-10-13T14:44:28.000Z",
-          "authors": "Kyeongrae Kim",
-          "summary": "Recent progress in generative models has made talking-head deepfakes highly realistic and easy to create, jeopardizing public trust. However, most audio-visual deepfake detectors rely on lip-speech synchronization and are designed for static, frontal videos, limiting their rel...",
           "tags": []
         }
       ]
