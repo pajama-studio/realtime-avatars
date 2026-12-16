@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T07:28:52.949Z",
+  "updatedAt": "2026-12-16T04:42:10.996Z",
   "source": "arXiv",
   "methods": {
     "metahuman": {
@@ -83,6 +83,17 @@
       "label": "Generative Video Models",
       "query": "cat:cs.CV AND ((all:\"talking head\" OR all:\"portrait animation\" OR all:\"head avatar\" OR all:reenactment) AND (all:audio OR all:speech OR all:lip OR all:avatar))",
       "items": [
+        {
+          "title": "FlexAvatar++: Reconstructing Animatable Gaussian Head Avatars from a Single Image",
+          "link": "https://arxiv.org/abs/2612.23969v1",
+          "published": "2026-12-15T08:06:42.000Z",
+          "authors": "Cheng Peng",
+          "summary": "Building practical avatar creation systems from casually captured portraits remains challenging, as they must reconstruct photorealistic and animatable 3D head avatars while jointly satisfying identity fidelity, flexible acquisition, efficient creation without per-subject opti...",
+          "tags": [
+            "gaussian",
+            "monocular"
+          ]
+        },
         {
           "title": "From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars",
           "link": "https://arxiv.org/abs/2612.18661v1",
@@ -207,14 +218,6 @@
           "tags": [
             "diffusion"
           ]
-        },
-        {
-          "title": "AV-FABLE: Audio-Visual Manipulation Forensics in Long-Form Videos",
-          "link": "https://arxiv.org/abs/2610.33413v1",
-          "published": "2026-10-24T03:01:21.000Z",
-          "authors": "Yuesheng Huang",
-          "summary": "Localized AI manipulations in long-form videos often affect brief events within otherwise authentic content, making video-level classification insufficient for forensic analysis. Existing audio-visual deepfake benchmarks largely focus on short talking-head clips, while long-fo...",
-          "tags": []
         }
       ]
     },
