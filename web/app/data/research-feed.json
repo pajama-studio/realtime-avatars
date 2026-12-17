@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:42:10.996Z",
+  "updatedAt": "2026-12-17T16:23:59.384Z",
   "source": "arXiv",
   "methods": {
     "metahuman": {
@@ -85,7 +85,7 @@
       "items": [
         {
           "title": "FlexAvatar++: Reconstructing Animatable Gaussian Head Avatars from a Single Image",
-          "link": "https://arxiv.org/abs/2612.23969v1",
+          "link": "https://arxiv.org/abs/2612.23969v2",
           "published": "2026-12-15T08:06:42.000Z",
           "authors": "Cheng Peng",
           "summary": "Building practical avatar creation systems from casually captured portraits remains challenging, as they must reconstruct photorealistic and animatable 3D head avatars while jointly satisfying identity fidelity, flexible acquisition, efficient creation without per-subject opti...",
@@ -96,7 +96,7 @@
         },
         {
           "title": "From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars",
-          "link": "https://arxiv.org/abs/2612.18661v1",
+          "link": "https://arxiv.org/abs/2612.18661v2",
           "published": "2026-12-11T15:12:56.000Z",
           "authors": "Andrija Petrović",
           "summary": "Audio-driven video diffusion models such as InfiniteTalk produce convincing talking-head video, but they need several GPU-seconds for every second of output and cannot drive an interactive avatar. We present a recipe that distils a few hours of a teacher's renders of one chara...",
@@ -226,6 +226,16 @@
       "query": "cat:cs.CV AND (all:gaussian AND (all:splatting OR all:\"gaussian splatting\" OR all:3dgs) AND (all:avatar OR all:human OR all:head OR all:talking OR all:conversation OR all:\"large avatar\"))",
       "items": [
         {
+          "title": "RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis",
+          "link": "https://arxiv.org/abs/2612.26485v1",
+          "published": "2026-12-16T12:37:19.000Z",
+          "authors": "Tao Wang",
+          "summary": "Generalizable human novel-view synthesis aims to generate RGB images of unseen humans from novel viewpoints using RGB observations captured from known views. Existing depth-driven human Gaussian Splatting methods typically convert predicted depths directly into Gaussian center...",
+          "tags": [
+            "gaussian"
+          ]
+        },
+        {
           "title": "Splat2View: Learning Viewpoint Utility Fields for 3D Gaussian Splatting",
           "link": "https://arxiv.org/abs/2612.16209v1",
           "published": "2026-12-10T06:28:05.000Z",
@@ -340,17 +350,6 @@
             "diffusion",
             "gaussian",
             "real-time"
-          ]
-        },
-        {
-          "title": "WildAnySplat: Feed-Forward 3D Gaussian Splatting in the Wild",
-          "link": "https://arxiv.org/abs/2611.31023v1",
-          "published": "2026-11-23T17:05:01.000Z",
-          "authors": "Richard Shaw",
-          "summary": "We present WildAnySplat, a feed-forward 3D Gaussian Splatting framework that enables robust novel-view synthesis from in-the-wild multi-view images. Unlike controlled captures, real-world images often contain multi-view inconsistencies caused by transient occluders, illuminati...",
-          "tags": [
-            "gaussian",
-            "multi-view"
           ]
         }
       ]
