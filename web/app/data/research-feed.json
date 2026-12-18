@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T16:23:59.384Z",
+  "updatedAt": "2026-12-18T16:08:05.037Z",
   "source": "arXiv",
   "methods": {
     "metahuman": {
@@ -188,7 +188,7 @@
         },
         {
           "title": "Emo-LiveSync: Real-Time Universal Lip Synchronization with Explicit Emotion Control",
-          "link": "https://arxiv.org/abs/2611.09074v1",
+          "link": "https://arxiv.org/abs/2611.09074v2",
           "published": "2026-11-06T07:01:35.000Z",
           "authors": "Sangjoon Yu",
           "summary": "Lip synchronization, the task of generating realistic lip movements synchronized with audio signals, is fundamental to applications such as film dubbing, virtual avatars, and digital content creation. Recent GAN-based methods offer computational efficiency but often lack visua...",
@@ -225,6 +225,17 @@
       "label": "Gaussian Splatting (3DGS)",
       "query": "cat:cs.CV AND (all:gaussian AND (all:splatting OR all:\"gaussian splatting\" OR all:3dgs) AND (all:avatar OR all:human OR all:head OR all:talking OR all:conversation OR all:\"large avatar\"))",
       "items": [
+        {
+          "title": "Efficient Conversion of 3D PBR Meshes to a Relightable Triplane-Based 3D Gaussian Splatting Representation for Transmission",
+          "link": "https://arxiv.org/abs/2612.27441v1",
+          "published": "2026-12-16T19:25:37.000Z",
+          "authors": "Dae Yeol Lee",
+          "summary": "We propose a framework for converting physically based rendering (PBR) mesh assets into a relightable triplane-based 3D Gaussian Splatting (3DGS) representation compatible with existing video transmission pipelines. The proposed representation augments triplane-based neural Ga...",
+          "tags": [
+            "gaussian",
+            "relighting"
+          ]
+        },
         {
           "title": "RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis",
           "link": "https://arxiv.org/abs/2612.26485v1",
@@ -338,18 +349,6 @@
           "summary": "Path-traced rendering shows CT and MR volumes with realistic lighting, but it restarts after every change of view, clipping plane or transfer function (TF), the map from voxel intensity to colour and opacity, which limits the frame rate. Feed-forward Gaussian splatting models ...",
           "tags": [
             "gaussian"
-          ]
-        },
-        {
-          "title": "SplatWAM: Splatting World Action Models for Real-Time 3D Imagination",
-          "link": "https://arxiv.org/abs/2611.33467v3",
-          "published": "2026-11-24T21:43:32.000Z",
-          "authors": "Frank Tsu-Fang Lu",
-          "summary": "World models typically predict future observations in pixel or latent space, limiting their ability to directly represent true 3D scene evolution. We present SplatWAM (Splatting World Action Model), a generative world model that learns action-conditioned dynamics directly over...",
-          "tags": [
-            "diffusion",
-            "gaussian",
-            "real-time"
           ]
         }
       ]
