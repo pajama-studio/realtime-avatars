@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T16:08:05.037Z",
+  "updatedAt": "2026-12-22T17:28:15.642Z",
   "source": "arXiv",
   "methods": {
     "metahuman": {
@@ -247,6 +247,16 @@
           ]
         },
         {
+          "title": "DF$^3$-3DGS: Learning from Cross-View Inconsistency for Distractor-free Feed-forward 3D Gaussian Splatting",
+          "link": "https://arxiv.org/abs/2612.32404v1",
+          "published": "2026-12-11T14:45:27.000Z",
+          "authors": "Wenjie Mu",
+          "summary": "Existing geometry backbone-based feed-forward neural rendering methods exhibit strong geometric modeling capabilities but remain vulnerable to unreliable observations in distractor-corrupted scenes, causing reconstruction degradation; although distractor-free feed-forward meth...",
+          "tags": [
+            "gaussian"
+          ]
+        },
+        {
           "title": "Splat2View: Learning Viewpoint Utility Fields for 3D Gaussian Splatting",
           "link": "https://arxiv.org/abs/2612.16209v1",
           "published": "2026-12-10T06:28:05.000Z",
@@ -339,16 +349,6 @@
           "tags": [
             "gaussian",
             "real-time"
-          ]
-        },
-        {
-          "title": "Feed-Forward Adaptive Gaussian Splatting for Interactive Medical Volume Rendering",
-          "link": "https://arxiv.org/abs/2611.34478v1",
-          "published": "2026-11-25T14:43:03.000Z",
-          "authors": "Zhongpai Gao",
-          "summary": "Path-traced rendering shows CT and MR volumes with realistic lighting, but it restarts after every change of view, clipping plane or transfer function (TF), the map from voxel intensity to colour and opacity, which limits the frame rate. Feed-forward Gaussian splatting models ...",
-          "tags": [
-            "gaussian"
           ]
         }
       ]
