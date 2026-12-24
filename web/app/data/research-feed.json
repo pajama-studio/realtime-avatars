@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T17:28:15.642Z",
+  "updatedAt": "2026-12-24T17:08:13.954Z",
   "source": "arXiv",
   "methods": {
     "metahuman": {
@@ -83,6 +83,19 @@
       "label": "Generative Video Models",
       "query": "cat:cs.CV AND ((all:\"talking head\" OR all:\"portrait animation\" OR all:\"head avatar\" OR all:reenactment) AND (all:audio OR all:speech OR all:lip OR all:avatar))",
       "items": [
+        {
+          "title": "AvatarSR: One-Step DiT for Real-Time Real-World Video Super-Resolution of Audio-Driven Talking Heads",
+          "link": "https://arxiv.org/abs/2612.36901v1",
+          "published": "2026-12-22T12:19:12.000Z",
+          "authors": "Lang Tian",
+          "summary": "Recently, significant progress has been made in video super-resolution (VSR) based on Diffusion Transformer (DiT) architectures. In audio-driven \"talking-head\" videos, the precise reconstruction of fine facial structures is crucial; however, conventional video super-resolution...",
+          "tags": [
+            "audio-driven",
+            "diffusion",
+            "real-time",
+            "transformer"
+          ]
+        },
         {
           "title": "FlexAvatar++: Reconstructing Animatable Gaussian Head Avatars from a Single Image",
           "link": "https://arxiv.org/abs/2612.23969v2",
@@ -208,16 +221,6 @@
             "gaussian",
             "monocular"
           ]
-        },
-        {
-          "title": "TaoMate-FVSR: Audio-Guided Facial Video Restoration",
-          "link": "https://arxiv.org/abs/2611.03393v2",
-          "published": "2026-11-02T16:29:25.000Z",
-          "authors": "Xinyang Li",
-          "summary": "Low-quality facial videos suffer from missing fine details, while AI-generated videos may additionally contain implausible teeth and lip movements that do not match the speech. Restoring the mouth region is particularly challenging: enhancing existing details can preserve stru...",
-          "tags": [
-            "diffusion"
-          ]
         }
       ]
     },
@@ -225,6 +228,27 @@
       "label": "Gaussian Splatting (3DGS)",
       "query": "cat:cs.CV AND (all:gaussian AND (all:splatting OR all:\"gaussian splatting\" OR all:3dgs) AND (all:avatar OR all:human OR all:head OR all:talking OR all:conversation OR all:\"large avatar\"))",
       "items": [
+        {
+          "title": "GoForward: Geometry- and Observation-Grounded Feed-Forward 4D Gaussian Reconstruction for Autonomous Driving",
+          "link": "https://arxiv.org/abs/2612.38685v1",
+          "published": "2026-12-23T09:24:11.000Z",
+          "authors": "Rui Yang",
+          "summary": "Feed-forward 4D Gaussian Splatting (4DGS) enables scalable driving-scene reconstruction, yet synthesizing high-fidelity novel views remains challenging as unconstrained attribute regression and low-dimensional appearance compression often lead to incoherent surface coverage an...",
+          "tags": [
+            "compression",
+            "gaussian"
+          ]
+        },
+        {
+          "title": "OneField: A Shared Embedding Space for NeRFs and 3D Gaussian Splatting",
+          "link": "https://arxiv.org/abs/2612.36625v1",
+          "published": "2026-12-22T09:27:17.000Z",
+          "authors": "Filippo Bartolucci",
+          "summary": "Radiance fields are a data modality where an object is stored as a function of space. Recent encoders read that function directly to perform classification, retrieval, segmentation, and language-based tasks. A radiance field is commonly stored in one of two formats: Neural Rad...",
+          "tags": [
+            "gaussian"
+          ]
+        },
         {
           "title": "Efficient Conversion of 3D PBR Meshes to a Relightable Triplane-Based 3D Gaussian Splatting Representation for Transmission",
           "link": "https://arxiv.org/abs/2612.27441v1",
@@ -328,27 +352,6 @@
           "tags": [
             "gaussian",
             "multi-view"
-          ]
-        },
-        {
-          "title": "DriveWild3R: Feedforward Transient Removal and Compact Reconstruction of Multi-Traversal Driving Data",
-          "link": "https://arxiv.org/abs/2611.39071v1",
-          "published": "2026-11-28T19:52:11.000Z",
-          "authors": "Finn Köhler",
-          "summary": "Multi-traversal drives observe the same road block under changing traffic and lighting, offering more observations from various viewpoints compared to single-traversal data. Existing feedforward 3D Gaussian Splatting approaches reconstruct a scene within seconds, yet on such d...",
-          "tags": [
-            "gaussian"
-          ]
-        },
-        {
-          "title": "UniFoS: Unifying 3D Foundation Priors with Stereo Geometry for Real-Time Human Gaussian Splatting",
-          "link": "https://arxiv.org/abs/2611.37087v1",
-          "published": "2026-11-27T08:45:51.000Z",
-          "authors": "Shunyuan Zheng",
-          "summary": "Human novel view synthesis places coupled demands on geometric fidelity, cross-view consistency, and rendering efficiency. Feed-forward Gaussian Splatting has shown strong potential for this task by avoiding per-scene optimization, yet existing stereo-based methods rely heavil...",
-          "tags": [
-            "gaussian",
-            "real-time"
           ]
         }
       ]
