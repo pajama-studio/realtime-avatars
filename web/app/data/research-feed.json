@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T17:08:13.954Z",
+  "updatedAt": "2026-12-29T17:50:08.642Z",
   "source": "arXiv",
   "methods": {
     "metahuman": {
@@ -262,7 +262,7 @@
         },
         {
           "title": "RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis",
-          "link": "https://arxiv.org/abs/2612.26485v1",
+          "link": "https://arxiv.org/abs/2612.26485v2",
           "published": "2026-12-16T12:37:19.000Z",
           "authors": "Tao Wang",
           "summary": "Generalizable human novel-view synthesis aims to generate RGB images of unseen humans from novel viewpoints using RGB observations captured from known views. Existing depth-driven human Gaussian Splatting methods typically convert predicted depths directly into Gaussian center...",
